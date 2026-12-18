@@ -1,0 +1,73 @@
+{
+  "rule_baseline": {
+    "accuracy": 67.19,
+    "precision": 85.71,
+    "recall": 41.25,
+    "f1_score": 55.7,
+    "roc_auc": 67.14,
+    "fpr": 6.88,
+    "hard_benign_fpr": 20.75,
+    "tp": 66,
+    "tn": 149,
+    "fp": 11,
+    "fn": 94
+  },
+  "naive_bayes": {
+    "accuracy": 96.25,
+    "precision": 94.05,
+    "recall": 98.75,
+    "f1_score": 96.34,
+    "roc_auc": 99.4,
+    "fpr": 6.25,
+    "hard_benign_fpr": 18.87,
+    "tp": 158,
+    "tn": 150,
+    "fp": 10,
+    "fn": 2
+  },
+  "linear_svm": {
+    "accuracy": 95.31,
+    "precision": 100.0,
+    "recall": 90.62,
+    "f1_score": 95.08,
+    "roc_auc": 99.53,
+    "fpr": 0.0,
+    "hard_benign_fpr": 0.0,
+    "tp": 145,
+    "tn": 160,
+    "fp": 0,
+    "fn": 15
+  },
+  "aegis_hybrid": {
+    "accuracy": 98.75,
+    "precision": 98.75,
+    "recall": 98.75,
+    "f1_score": 98.75,
+    "roc_auc": 99.89,
+    "fpr": 1.25,
+    "hard_benign_fpr": 3.77,
+    "tp": 158,
+    "tn": 158,
+    "fp": 2,
+    "fn": 2
+  },
+  "cross_validation": {
+    "cv_f1_mean": 100.0,
+    "cv_f1_std": 0.0,
+    "cv_acc_mean": 100.0,
+    "cv_auc_mean": 100.0
+  },
+  "latency_ms": {
+    "p50": 1.66,
+    "p95": 1.88,
+    "mean": 1.67
+  },
+  "dataset": {
+    "total": 1600,
+    "train": 1280,
+    "test": 320,
+    "attack_samples": 800,
+    "benign_samples": 800,
+    "hard_benign_samples": 266
+  }
+}
